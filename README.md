@@ -111,6 +111,22 @@ python -m streamlit run stream.py
 ```
 
 The application will open in your browser.
+## 🖥️ Application Screenshots
+
+### Login & Signup
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Home](screenshots/Home.png)
+
+### X-Ray Upload
+![Patient](screenshots/addpatient.png)
+
+### Prediction Results
+![Dashboard](screenshots/Dashboard.png)
+
+### PDF Report
+![History](screenshots/History.png)
 
 ## 📊 Model Training & Evaluation
 
