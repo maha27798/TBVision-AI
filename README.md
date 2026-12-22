@@ -114,19 +114,19 @@ The application will open in your browser.
 ## 🖥️ Application Screenshots
 
 ### Login & Signup
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/login.png.png)
 
 ### Dashboard
-![Home](screenshots/Home.png)
+![Home](screenshots/Home.png.png)
 
 ### X-Ray Upload
-![Patient](screenshots/addpatient.png)
+![Patient](screenshots/addpatient.png.png)
 
 ### Prediction Results
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashboard.png.png)
 
 ### PDF Report
-![History](screenshots/History.png)
+![History](screenshots/History.png.png)
 
 ## 📊 Model Training & Evaluation
 
